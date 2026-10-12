@@ -63,6 +63,8 @@
   .book .year{font-family:"Karla",sans-serif;font-size:.95rem;color:var(--muted);margin-top:.6rem}
   .book h4{font-size:1.3rem;font-weight:600;margin:0 0 .35rem;line-height:1.3}
   .book p{margin:0;max-width:34rem}
+  .book .read-online{font-family:"Karla",system-ui,sans-serif;font-size:1rem;margin-top:.8rem;line-height:1.7}
+  .book .read-online a{display:block;font-weight:600;width:fit-content}
   .book .meta{font-family:"Karla",sans-serif;font-size:.95rem;color:var(--muted);margin-top:.5rem}
   blockquote{
     margin:1rem 0 0;padding-left:1.25rem;border-left:2px solid var(--brass);
@@ -165,7 +167,8 @@
           </div>
           <div>
             <h4>Family Purity — A Guide to Marital Fulfillment</h4>
-            <p>My main English work: a complete guide to the laws and customs of taharas hamishpacha, following the Shulchan Aruch of the Alter Rebbe, written in a warm and usable tone for the English-speaking home. Read the chapters free at <a href="https://www.familypurity.com/">FamilyPurity.com</a>.</p>
+            <p>My main English work: a complete guide to the laws and customs of taharas hamishpacha, following the Shulchan Aruch of the Alter Rebbe, written in a warm and usable tone for the English-speaking home.</p>
+            <p class="read-online"><a href="https://www.familypurity.com/">Read it free online at FamilyPurity.com &rarr;</a> <a href="https://www.familypurity.com/start-here.html">New to family purity? Start here</a></p>
             <blockquote>"Well researched, and fills a void."<cite>Chabad Rabbinical Court of Eretz Yisrael</cite></blockquote>
           </div>
         </article>
@@ -311,7 +314,7 @@
 </main>
 
 <footer>
-  <div class="wrap">© <span id="yr"></span> Fishel Jacobs</div>
+  <div class="wrap">© <span id="yr"></span> Fishel Jacobs &middot; <a href="https://www.familypurity.com/">FamilyPurity.com</a></div>
 </footer>
 
 <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
